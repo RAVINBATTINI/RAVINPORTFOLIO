@@ -1,367 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ravin Battini — CSE Student & Curious Learner</title>
-  <meta name="description" content="Portfolio of Ravin Battini, a B.Tech Computer Science and Engineering student at Kamala Institute of Technology & Science, learning to code and exploring how things work." />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ead8d4">
+  <meta name="description" content="Ravin Battini — Building Beyond Ideas. Computer Science student, curious builder and technology enthusiast.">
+  <title>Ravin — Building Beyond Ideas</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Top Scroll Progress Indicator -->
-  <div class="scroll-progress-wrap" aria-hidden="true">
-    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
-  </div>
-
-  <!-- Soft Ambient Motion Backdrop -->
-  <div class="ambient-bg" aria-hidden="true">
-    <span class="ambient-orb orb-one"></span>
-    <span class="ambient-orb orb-two"></span>
-  </div>
-
-  <!-- Personalized Welcome Banner (triggered via ?email=user@gmail.com or interactive button) -->
-  <div id="welcome-banner" class="welcome-banner hidden" role="status" aria-live="polite">
-    <div class="banner-inner">
-      <span id="welcome-message">Welcome to my portfolio.</span>
-      <button id="dismiss-banner" class="banner-close" aria-label="Dismiss welcome message">&times;</button>
+  <!-- Vertical Scroll Progress Rail (Unseen-inspired) -->
+  <div class="v-scroll-rail" id="vScrollRail" aria-hidden="true">
+    <div class="v-scroll-track">
+      <div class="v-scroll-thumb" id="vScrollThumb"></div>
     </div>
+    <span class="v-scroll-pct" id="vScrollPct">00</span>
   </div>
 
-  <!-- Navigation Header -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#home" class="brand">
-        <span class="brand-dot"></span>
-        <span>Ravin Battini</span>
-      </a>
-      <nav class="nav" aria-label="Primary Navigation">
-        <a href="#about"><span>01</span> About</a>
-        <a href="#skills"><span>02</span> Skills</a>
-        <a href="#projects"><span>03</span> Projects</a>
-        <a href="#journey"><span>04</span> Vision &amp; Academics</a>
-        <a href="#contact"><span>05</span> Contact</a>
-      </nav>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
+  <!-- Top Progress Line -->
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
-  <main>
-    <!-- Hero Section -->
-    <section id="home" class="hero section">
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <div class="status-badge">
-            <span class="pulse-dot"></span>
-            CSE Student · Learning &amp; Exploring
-          </div>
-          <h1 class="hero-title">
-            Learning to code and curious about how things work.
-          </h1>
-          <p class="hero-subtitle">
-            I am <strong>Ravin Battini</strong>, a B.Tech Computer Science and Engineering student at <strong>Kamala Institute of Technology &amp; Science, Singapur</strong>. I am taking things step by step, practicing fundamentals, and exploring how software and systems come together.
-          </p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">See What I&rsquo;m Trying</a>
-            <button type="button" id="personalize-btn" class="btn btn-secondary">Personalize Greeting</button>
-          </div>
-          <div class="hero-meta">
-            <div>
-              <span class="meta-label">Institution</span>
-              <span class="meta-value">KITS, Singapur</span>
-            </div>
-            <div>
-              <span class="meta-label">Stage</span>
-              <span class="meta-value">CSE Student &amp; Learner</span>
-            </div>
-            <div>
-              <span class="meta-label">Focus</span>
-              <span class="meta-value">Basics, Code &amp; Curiosity</span>
-            </div>
+  <!-- Entry Gate (Enlarged typography, no audio) -->
+  <section id="entry" aria-label="Welcome">
+    <div class="entry-inner">
+      <div class="eyes" aria-hidden="true">
+        <div class="eye"><div class="pupil"></div></div>
+        <div class="eye"><div class="pupil"></div></div>
+      </div>
+      <p class="entry-kicker">RAVIN BATTINI — PERSONAL PORTFOLIO</p>
+      <p class="entry-copy">A curious mind, exploring technology and building ideas into something real.</p>
+      <button class="enter" id="enterSite" type="button">Enter <span>↗</span></button>
+    </div>
+  </section>
+
+  <!-- Main Site Shell -->
+  <div id="site">
+    <button class="menu-btn" id="menuOpen" type="button" aria-label="Open navigation">
+      <span class="menu-lines"></span>
+    </button>
+
+    <!-- Primary Archive View -->
+    <div id="mainView">
+      <header class="hero" id="home">
+        <div class="brand">RAVIN BATTINI</div>
+        <div class="sunbeam"></div>
+        <div class="architecture" aria-hidden="true">
+          <div class="wall-frame"></div>
+          <div class="orb"></div>
+          <div class="steps">
+            <div class="step"></div>
+            <div class="step"></div>
+            <div class="step"></div>
+            <div class="step"></div>
           </div>
         </div>
+        <div class="hero-content">
+          <div class="eyebrow">A COMPUTER SCIENCE STUDENT · A CURIOUS BUILDER</div>
+          <h1>Building the<br><em>unexpected.</em></h1>
+          <p class="hero-sub">Ravin — Building Beyond Ideas</p>
+          <a class="cta" href="#archive">Explore my work <b>↗</b></a>
+        </div>
+        <div class="hero-note">Scroll to explore ↓</div>
+      </header>
 
-        <!-- Avatar / Photo Card -->
-        <div class="hero-visual reveal" style="--stagger: 120ms;">
-          <div class="avatar-card" id="avatar-card">
-            <div class="avatar-ring"></div>
-            <div class="avatar-frame">
-              <img src="ravin-avatar.png" alt="Ravin Battini Portrait" id="avatar-img" onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';" />
-              <div id="avatar-fallback" class="avatar-fallback" aria-hidden="true">
-                <span class="initials">RB</span>
-                <span class="fallback-caption">Add your photo at<br><code>assets/ravin-avatar.png</code></span>
+      <main>
+        <section class="archive" id="archive">
+          <div class="archive-sticky-bar" id="archiveStickyBar">
+            <div class="archive-head">
+              <div>
+                <div class="section-label">PORTFOLIO ARCHIVE</div>
+                <h2>Explore everything.</h2>
+              </div>
+              <div class="filter-wrap">
+                <button class="filter-btn" id="filterToggle" type="button" aria-expanded="true">Filter cards ⌄</button>
               </div>
             </div>
-            <div class="floating-chip chip-top">C · C++ · Python</div>
-            <div class="floating-chip chip-bottom">Curious Learner</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 01 About Section -->
-    <section id="about" class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index">01</span>
-          <h2>About Me</h2>
-          <p class="section-lead">Taking steady steps in Computer Science while staying curious about how technology and everyday systems work.</p>
-        </div>
-
-        <div class="about-grid">
-          <article class="card motion-card reveal" style="--stagger: 0ms;">
-            <h3>Learning the Basics</h3>
-            <p>
-              I am a B.Tech Computer Science and Engineering student at Kamala Institute of Technology &amp; Science, Singapur, Telangana. I am focusing on understanding core programming concepts clearly rather than rushing ahead.
-            </p>
-          </article>
-          <article class="card motion-card reveal" style="--stagger: 100ms;">
-            <h3>Curiosity &amp; Practice</h3>
-            <p>
-              I like breaking down ideas to see how things work underneath—whether that is a small C program, a simple webpage, or a new concept I am reading up on for the first time.
-            </p>
-          </article>
-          <article class="card motion-card reveal" style="--stagger: 200ms;">
-            <h3>Listening &amp; Growing</h3>
-            <p>
-              Outside of coursework, I enjoy participating in group discussions, debates, and conversations that help me think more clearly, ask better questions, and learn from others.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 Skills Section -->
-    <section id="skills" class="section">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index">02</span>
-          <h2>What I&rsquo;m Working On</h2>
-          <p class="section-lead">Early-stage technical skills I am practicing alongside everyday communication habits.</p>
-        </div>
-
-        <div class="skills-grid">
-          <!-- Hard Skills -->
-          <div class="skill-panel motion-card reveal" style="--stagger: 0ms;">
-            <div class="panel-head">
-              <h3>Technical Basics</h3>
-              <span class="tag">Learning</span>
-            </div>
-            <ul class="skill-list">
-              <li>
-                <strong>C Programming</strong>
-                <span>Practicing core syntax, loops, functions, structures, and basic file handling.</span>
-              </li>
-              <li>
-                <strong>C++ (Exploring)</strong>
-                <span>Getting familiar with classes, objects, and structured problem-solving.</span>
-              </li>
-              <li>
-                <strong>Python (Exploring)</strong>
-                <span>Learning basic syntax and simple scripts to see how Python works.</span>
-              </li>
-              <li>
-                <strong>HTML, CSS &amp; JS Basics</strong>
-                <span>Experimenting with page layout, styling, and simple browser behavior in VS Code.</span>
-              </li>
-              <li>
-                <strong>Microsoft Office</strong>
-                <span>Comfortable organizing notes, documents, and simple slides.</span>
-              </li>
-            </ul>
+            <div class="filters" id="filters" aria-label="Filter cards by category"></div>
           </div>
 
-          <!-- Soft Skills -->
-          <div class="skill-panel motion-card reveal" style="--stagger: 120ms;">
-            <div class="panel-head">
-              <h3>Everyday Strengths</h3>
-              <span class="tag tag-soft">Growing</span>
-            </div>
-            <ul class="skill-list">
-              <li>
-                <strong>Curiosity</strong>
-                <span>Eager to ask why things work the way they do and learn from trial and error.</span>
-              </li>
-              <li>
-                <strong>Discussion &amp; Expression</strong>
-                <span>Practicing clear speaking and listening through college discussions and activities.</span>
-              </li>
-              <li>
-                <strong>Teamwork</strong>
-                <span>Happy to cooperate, share notes, and learn alongside classmates.</span>
-              </li>
-              <li>
-                <strong>Patience &amp; Consistency</strong>
-                <span>Trying to show up regularly even when a topic feels unfamiliar at first.</span>
-              </li>
-              <li>
-                <strong>Openness to Feedback</strong>
-                <span>Willing to adjust, fix mistakes, and improve step by step.</span>
-              </li>
-            </ul>
+          <div class="archive-stage" id="archiveStage">
+            <div class="floating-feed" id="cardFeed"></div>
           </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- 03 Projects Section -->
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index">03</span>
-          <h2>Early Exercises &amp; Ideas</h2>
-          <p class="section-lead">Small learning exercises and ideas I am exploring as a student.</p>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card motion-card reveal" style="--stagger: 0ms;">
-            <div class="project-top">
-              <span class="project-year">2026</span>
-              <span class="project-badge">C · Practice</span>
-            </div>
-            <h3>Student Record Exercise in C</h3>
-            <p class="project-desc">
-              A beginner console exercise in C to practice structs, menus, and saving/reading records from a file while learning how data persists on disk.
-            </p>
-            <ul class="project-highlights">
-              <li>Practiced <code>struct</code> definitions and basic file read/write operations.</li>
-              <li>Tested menus and input handling in Code::Blocks.</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/RAVINBATTINI" target="_blank" rel="noopener noreferrer" class="link-arrow">GitHub Profile &rarr;</a>
-            </div>
-          </article>
-
-          <article class="project-card motion-card reveal" style="--stagger: 100ms;">
-            <div class="project-top">
-              <span class="project-year">2026</span>
-              <span class="project-badge">Web · Exploring</span>
-            </div>
-            <h3>Timetable Layout Exploration</h3>
-            <p class="project-desc">
-              An early web experiment exploring how timetable grids and schedule rules can be organized cleanly in the browser.
-            </p>
-            <ul class="project-highlights">
-              <li>Learning how HTML, CSS, and JavaScript connect together.</li>
-              <li>Exploring simple ways to organize classes and time slots.</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/RAVINBATTINI" target="_blank" rel="noopener noreferrer" class="link-arrow">GitHub Profile &rarr;</a>
-            </div>
-          </article>
-
-          <article class="project-card motion-card reveal" style="--stagger: 200ms;">
-            <div class="project-top">
-              <span class="project-year">Ongoing</span>
-              <span class="project-badge">Curiosity</span>
-            </div>
-            <h3>Learning How Web &amp; AI Tools Work</h3>
-            <p class="project-desc">
-              A personal learning space for testing small ideas, understanding how websites run locally, and seeing how AI tools assist learners.
-            </p>
-            <ul class="project-highlights">
-              <li>Focused on understanding fundamentals before anything complex.</li>
-              <li>Building comfort with everyday developer tools.</li>
-            </ul>
-            <div class="project-links">
-              <a href="#contact" class="link-arrow">Say Hello &rarr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 Vision & Academics Section -->
-    <section id="journey" class="section">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index">04</span>
-          <h2>Academics &amp; Curiosity</h2>
-          <p class="section-lead">Where I am right now and what I am curious to learn next.</p>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-item reveal" style="--stagger: 0ms;">
-            <span class="timeline-dot"></span>
-            <div class="timeline-content">
-              <span class="timeline-date">Present</span>
-              <h3>B.Tech in Computer Science &amp; Engineering</h3>
-              <p class="timeline-org">Kamala Institute of Technology &amp; Science, Singapur, Telangana</p>
-              <p>Learning the foundations of computer science, writing practice code, and taking part in campus discussions to grow my understanding and confidence.</p>
-            </div>
+        <!-- Closing Contact Band -->
+        <section class="closing-contact" id="contact">
+          <div class="section-label">04 — GET IN TOUCH</div>
+          <h2>Say hello.</h2>
+          <p class="closing-sub">Have an idea, want to collaborate, or want to explore my work? Reach out directly through any channel below.</p>
+          <div class="closing-links">
+            <a href="mailto:ravinbattini1011@gmail.com">ravinbattini1011@gmail.com ↗</a>
+            <a href="https://github.com/RAVINBATTINI" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.instagram.com/rawinn_____028?knvt=eTBsbThlaTA2MDJq" target="_blank" rel="noopener">Instagram ↗</a>
+            <a href="https://wa.me/919491802404?s=t" target="_blank" rel="noopener">WhatsApp ↗</a>
           </div>
+        </section>
+      </main>
 
-          <div class="timeline-item reveal" style="--stagger: 120ms;">
-            <span class="timeline-dot"></span>
-            <div class="timeline-content">
-              <span class="timeline-date">Looking Ahead</span>
-              <h3>Curious About Systems, People &amp; Ideas</h3>
-              <p class="timeline-org">Continuous Learning</p>
-              <p>Interested in understanding how software works behind the scenes as well as how real-world institutions, policy, and communication shape society.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 Contact Section -->
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index">05</span>
-          <h2>Contact</h2>
-          <p class="section-lead">Feel free to reach out by email, WhatsApp, or social links.</p>
-        </div>
-
-        <div class="contact-grid">
-          <a href="mailto:ravindrabattini1011@gmail.com" class="contact-card motion-card reveal" style="--stagger: 0ms;">
-            <span class="contact-label">Email</span>
-            <span class="contact-value">ravindrabattini1011@gmail.com</span>
-          </a>
-          <a href="https://wa.me/919491802404" target="_blank" rel="noopener noreferrer" class="contact-card motion-card reveal" style="--stagger: 70ms;">
-            <span class="contact-label">WhatsApp</span>
-            <span class="contact-value">+91 94918 02404</span>
-          </a>
-          <a href="https://github.com/RAVINBATTINI" target="_blank" rel="noopener noreferrer" class="contact-card motion-card reveal" style="--stagger: 140ms;">
-            <span class="contact-label">GitHub</span>
-            <span class="contact-value">github.com/RAVINBATTINI</span>
-          </a>
-          <a href="https://www.instagram.com/rawinn_____028?knvt=eTBsbThlaTA2MDJq" target="_blank" rel="noopener noreferrer" class="contact-card motion-card reveal" style="--stagger: 210ms;">
-            <span class="contact-label">Instagram</span>
-            <span class="contact-value">@rawinn_____028</span>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year"></span> Ravin Battini. Built with HTML, CSS &amp; JavaScript.</p>
-      <a href="#top" class="back-top">Back to top &uarr;</a>
+      <footer>RAVIN BATTINI · BUILDING BEYOND IDEAS</footer>
     </div>
-  </footer>
 
-  <!-- Lightweight Greeting Modal -->
-  <div id="greeting-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-backdrop" id="modal-backdrop"></div>
-    <div class="modal-card">
-      <h3 id="modal-title">Personalize Your Visit</h3>
-      <p>Enter your Gmail address below to see a personalized welcome message. (Nothing is stored on a server—it stays right in your browser.)</p>
-      <form id="greeting-form">
-        <input type="email" id="visitor-email" placeholder="example@gmail.com" required autocomplete="email" />
-        <div class="modal-actions">
-          <button type="button" class="btn btn-secondary" id="modal-cancel">Cancel</button>
-          <button type="submit" class="btn btn-primary">Welcome Me</button>
+    <!-- Dedicated Detail Page View (#card/<id>) -->
+    <section id="detailView" class="detail-view" aria-live="polite" hidden>
+      <div class="detail-topbar">
+        <button class="back-btn" id="backToArchive" type="button">← Back to archive</button>
+        <span class="detail-counter" id="detailCounter">01 / 12</span>
+      </div>
+
+      <article class="detail-article">
+        <div class="detail-visual" id="detailVisual"></div>
+
+        <div class="detail-content">
+          <div class="section-label" id="detailLabel">DETAILS</div>
+          <h1 id="detailTitle"></h1>
+          <p class="detail-sub" id="detailSub"></p>
+          <div class="detail-essay" id="detailEssay"></div>
+          <div class="detail-tags" id="detailTags"></div>
+          <div class="detail-actions" id="detailActions"></div>
+
+          <div class="detail-pager">
+            <button class="pager-btn" id="prevCard" type="button">← Previous</button>
+            <button class="pager-btn" id="nextCard" type="button">Next →</button>
+          </div>
         </div>
-      </form>
-    </div>
+      </article>
+      <footer>RAVIN BATTINI · BUILDING BEYOND IDEAS</footer>
+    </section>
   </div>
 
-  <script src="script.js"></script>
+  <!-- Navigation Drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <button class="drawer-close" id="menuClose" type="button" aria-label="Close navigation">×</button>
+    <nav>
+      <a href="#home">01 Index</a>
+      <a href="#archive" data-filter="All">02 All Cards</a>
+      <a href="#archive" data-filter="About">03 About</a>
+      <a href="#archive" data-filter="Projects">04 Projects</a>
+      <a href="#archive" data-filter="Exploring">05 Exploring</a>
+      <a href="#archive" data-filter="Connect">06 Connect</a>
+    </nav>
+  </div>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
